@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 80 352 288" role="img" aria-labelledby="angMarkTitle">
+  <title id="angMarkTitle">AnG Studio</title>
+  <g fill="none" stroke="#ee3124" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M150 96H96v54"/>
+    <path d="M362 96h54v54"/>
+    <path d="M96 288v54h54"/>
+    <path d="M416 288v54h-54"/>
+    <path d="M323 183A64 64 0 1 0 327 241"/>
+    <path d="M327 241v-25h-42"/>
+    <path d="M178 290 232 136 292 290" stroke-linejoin="round"/>
+    <path d="M201 242h58"/>
+  </g>
+</svg>

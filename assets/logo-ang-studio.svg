@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="angTitle">
+  <title id="angTitle">AnG Studio</title>
+  <g fill="none" stroke="#ee3124" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- narożniki -->
+    <path d="M150 96H96v54"/>
+    <path d="M362 96h54v54"/>
+    <path d="M96 288v54h54"/>
+    <path d="M416 288v54h-54"/>
+    <!-- monogram G -->
+    <path d="M323 183A64 64 0 1 0 327 241"/>
+    <path d="M327 241v-25h-42"/>
+    <!-- monogram A -->
+    <path d="M178 290 232 136 292 290" stroke-linejoin="round"/>
+    <path d="M201 242h58"/>
+  </g>
+  <text x="256" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" letter-spacing="1.5" fill="#f2f2f0">
+    <tspan font-weight="600">AnG</tspan>
+    <tspan font-weight="400" dx="10">STUDIO</tspan>
+  </text>
+</svg>
